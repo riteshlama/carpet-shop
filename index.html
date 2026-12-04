@@ -4,9 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Carpet Shop</title>
+  <style>
+    body{font-family:sans-serif;max-width:800px;margin:auto;padding:20px;background:#faf7f2;color:#2b2b2b}
+    h1{margin-bottom:4px}
+    .sub{color:#666;margin-top:0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:24px 0}
+    .card{background:#fff;border:1px solid #e4ddd0;border-radius:10px;padding:12px}
+    .photo{background:#e9e1d3;height:130px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7a6f5d;font-size:14px}
+    .btn{display:inline-block;background:#25d366;color:#fff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:bold}
+    footer{margin-top:30px;color:#888;font-size:13px}
+  </style>
 </head>
-<body style="font-family:sans-serif;max-width:700px;margin:auto;padding:20px">
+<body>
   <h1>Carpet Shop</h1>
-  <p>Beautiful carpets for every room. Catalog coming soon.</p>
+  <p class="sub">Carpets for every room. Message us for sizes, prices and availability.</p>
+
+  <div class="grid">
+    <div class="card"><div class="photo">Photo coming soon</div><h3>Living Room</h3></div>
+    <div class="card"><div class="photo">Photo coming soon</div><h3>Bedroom</h3></div>
+    <div class="card"><div class="photo">Photo coming soon</div><h3>Office</h3></div>
+    <div class="card"><div class="photo">Photo coming soon</div><h3>Runners and Small Rugs</h3></div>
+  </div>
+
+  <a class="btn" href="https://wa.me/977XXXXXXXXXX">Message us on WhatsApp</a>
+
+  <footer>Photos, prices and details will be added soon.</footer>
 </body>
 </html>
